@@ -1,0 +1,56 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxfbk5htnuw7d"]
+
+[ext_resource type="Script" uid="uid://qvif6p5x4m4u" path="res://UI/startscreen/start_screen.gd" id="1_s4vtk"]
+
+[node name="StartScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s4vtk")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 459.0
+offset_top = 197.0
+offset_right = 680.0
+offset_bottom = 285.0
+text = "Play"
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 467.0
+offset_top = 400.0
+offset_right = 671.0
+offset_bottom = 479.0
+text = "Exit"
+
+[node name="Panel" type="Panel" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 350.0
+offset_top = 123.0
+offset_right = 663.0
+offset_bottom = 439.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+layout_mode = 0
+offset_right = 81.92
+offset_bottom = 101.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "easy"
+
+[node name="Button2" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "normal"
+
+[node name="Button3" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "hard"

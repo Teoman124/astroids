@@ -11,3 +11,9 @@
 6 later kan je infinite mode dan kies je een moeilijkhied aan en dan speel je het 
 7 soms als je een astroide breekt krijg je een HP drop dus een exstra leven de max op HP is 3
 8 je kan ook een shield krijgen maar dat krijg je bij 5 10 15 etc dus niet vaak ofzo
+
+9 moeilijktheids curf met lvls 
+10 eind menu met high score hoeveel astroids etc als je spel eindigd
+
+hoe gaat de einde van de game komen?
+arcade is te dichtbij de main game maar ik wil wel een endless optie voor om te relaxen 

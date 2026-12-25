@@ -1,13 +1,15 @@
-[gd_scene load_steps=4 format=3 uid="uid://qiv8vp5r3foj"]
+[gd_scene load_steps=5 format=3 uid="uid://qiv8vp5r3foj"]
 
 [ext_resource type="Script" uid="uid://briuyv07qwewn" path="res://characters/player/player.gd" id="1_xhfnw"]
 [ext_resource type="Texture2D" uid="uid://bbl5xr625l7wa" path="res://sprites/PlayerV2.png" id="2_jr8aq"]
+[ext_resource type="PackedScene" uid="uid://dl6xvnc7xyovn" path="res://characters/bullet/Bullet.tscn" id="3_4oy4f"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4oy4f"]
 radius = 8.062258
 
 [node name="Player" type="CharacterBody2D"]
 script = ExtResource("1_xhfnw")
+bullet_scene = ExtResource("3_4oy4f")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture = ExtResource("2_jr8aq")
